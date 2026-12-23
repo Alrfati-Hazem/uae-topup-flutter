@@ -1,0 +1,170 @@
+{
+  "app": {
+    "title": "Mobile Top-up"
+  },
+  "common": {
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "done": "Done",
+    "close": "Close",
+    "remove": "Remove",
+    "language": "Language",
+    "switchLanguage": "العربية",
+    "useDarkTheme": "Switch to dark theme",
+    "useLightTheme": "Switch to light theme"
+  },
+  "errors": {
+    "network": {
+      "title": "No connection",
+      "message": "Check your internet connection and try again."
+    },
+    "timeout": {
+      "title": "Taking too long",
+      "message": "The service didn't answer in time. Please try again."
+    },
+    "general": {
+      "title": "Something went wrong",
+      "message": "We couldn't complete your request. Please try again."
+    },
+    "validation": {
+      "title": "Can't continue"
+    },
+    "codes": {
+      "insufficientBalance": "Your balance doesn't cover this top-up and the AED 3 service fee.",
+      "beneficiaryMonthlyLimitExceeded": "This top-up goes over the monthly limit for this beneficiary.",
+      "monthlyLimitExceeded": "This top-up goes over your AED 3,000 monthly limit for all beneficiaries.",
+      "invalidAmount": "Choose one of the available top-up amounts.",
+      "beneficiaryLimitReached": "You can have up to 5 active beneficiaries. Remove one to add another.",
+      "beneficiaryNotFound": "This beneficiary no longer exists.",
+      "beneficiaryInactive": "This beneficiary was removed.",
+      "duplicateBeneficiary": "This number is already one of your beneficiaries.",
+      "invalidNickname": "Nickname must be 1 to 20 characters.",
+      "invalidPhoneNumber": "Enter a valid UAE mobile number.",
+      "serviceUnavailable": "The top-up service is busy right now. Please try again shortly.",
+      "invalidCredentials": "Incorrect mobile number or password.",
+      "unauthorized": "Your session ended. Please sign in again."
+    }
+  },
+  "offline": {
+    "banner": "You're offline. Showing your last saved data.",
+    "staleData": "Showing saved data — pull to refresh.",
+    "actionNeedsConnection": "You're offline. Connect to the internet to continue."
+  },
+  "auth": {
+    "welcomeTitle": "Welcome back",
+    "phoneLabel": "Mobile number",
+    "passwordLabel": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "signIn": "Sign in",
+    "passwordEmpty": "Enter your password.",
+    "demoAccountsTitle": "Demo accounts",
+    "demoAccountsSubtitle": "Tap an account to sign in. Both use the password {password}.",
+    "demoLimit": "{limit} per beneficiary each month",
+    "signOut": "Sign out",
+    "signOutTitle": "Sign out?",
+    "signOutMessage": "You'll need to sign in again to top up.",
+    "sessionExpired": "Your session ended. Please sign in again."
+  },
+  "home": {
+    "greeting": "Hi, {}",
+    "balanceLabel": "Available balance",
+    "verified": "Verified",
+    "unverified": "Not verified",
+    "monthlyUsage": "Topped up this month",
+    "usageOf": "{used} of {limit}",
+    "unverifiedHint": "Unverified accounts can top up {} per beneficiary each month.",
+    "beneficiariesTitle": "Beneficiaries",
+    "beneficiariesCount": "{count} of {max}",
+    "addBeneficiary": "Add",
+    "maxBeneficiariesReached": "You've reached {} active beneficiaries. Remove one to add another.",
+    "history": "History",
+    "loadError": "We couldn't load your account."
+  },
+  "beneficiaries": {
+    "emptyTitle": "No beneficiaries yet",
+    "emptyMessage": "Add a UAE mobile number to start topping up.",
+    "topUp": "Top up",
+    "usedThisMonth": "{used} of {limit} this month",
+    "limitReached": "Monthly limit reached",
+    "moreOptions": "More options for {}",
+    "removeTitle": "Remove {}?",
+    "removeMessage": "You can add this number again later. Top-ups already sent this month still count toward its limit.",
+    "removed": "{} was removed.",
+    "added": "{} was added."
+  },
+  "addBeneficiary": {
+    "title": "Add beneficiary",
+    "nicknameLabel": "Nickname",
+    "nicknameHint": "e.g. Mom",
+    "phoneLabel": "UAE mobile number",
+    "phoneHint": "50 123 4567",
+    "submit": "Add beneficiary",
+    "nicknameEmpty": "Enter a nickname.",
+    "nicknameTooLong": "Use {} characters or fewer.",
+    "phoneEmpty": "Enter a mobile number.",
+    "phoneInvalid": "Enter a valid UAE mobile number, e.g. 050 123 4567.",
+    "phoneDuplicate": "This number is already one of your beneficiaries."
+  },
+  "topUp": {
+    "title": "Top up",
+    "chooseAmount": "Choose an amount",
+    "remainingForBeneficiary": "Left for {} this month",
+    "remainingOverall": "Left for all beneficiaries",
+    "remainingOfLimit": "{remaining} left of {limit}",
+    "summaryAmount": "Top-up amount",
+    "summaryFee": "Service fee",
+    "summaryTotal": "Total to pay",
+    "summaryBalanceAfter": "Balance after",
+    "submit": "Top up {}",
+    "selectAmount": "Select an amount",
+    "reasonLowBalance": "Low balance",
+    "reasonOverLimit": "Over limit",
+    "reasonUnavailable": "Unavailable",
+    "confirmTitle": "Confirm top-up",
+    "confirmMessage": "{amount} will be sent to {name} ({phone}). {total} will be taken from your balance, including the {fee} service fee.",
+    "confirmAction": "Confirm and pay",
+    "beneficiaryUnavailable": "This beneficiary is no longer available.",
+    "optionsFromCache": "Showing saved top-up options."
+  },
+  "topUpSuccess": {
+    "title": "Top-up sent",
+    "message": "{amount} was added to {name}'s number.",
+    "reference": "Reference",
+    "date": "Date",
+    "amountPaid": "Total paid",
+    "newBalance": "New balance",
+    "done": "Done",
+    "copyReference": "Copy reference",
+    "referenceCopied": "Reference copied"
+  },
+  "transactions": {
+    "title": "Transaction history",
+    "emptyTitle": "No top-ups yet",
+    "emptyMessage": "Top-ups you send will show up here.",
+    "statusSuccess": "Successful",
+    "statusPending": "Pending",
+    "statusFailed": "Failed",
+    "loadMoreError": "Couldn't load more. Tap to try again.",
+    "noMore": "That's everything.",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "breakdown": "{amount} + {fee} fee",
+    "monthTotal": "{total} topped up",
+    "detailsTitle": "Top-up details"
+  },
+  "devTools": {
+    "title": "Demo controls",
+    "subtitle": "These act on the mock backend so every rule and error path can be tried.",
+    "offline": "Simulate offline",
+    "offlineSubtitle": "Every request fails with a connection error",
+    "failures": "Simulate server errors",
+    "failuresSubtitle": "30% of requests fail with HTTP 503",
+    "slowNetwork": "Slow network",
+    "slowNetworkSubtitle": "3 seconds per request",
+    "addBalance": "Add AED 500 to balance",
+    "lowBalance": "Set balance to AED 12",
+    "reset": "Reset demo data",
+    "done": "Updated."
+  }
+}

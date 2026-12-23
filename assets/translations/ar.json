@@ -1,0 +1,170 @@
+{
+  "app": {
+    "title": "شحن الرصيد"
+  },
+  "common": {
+    "retry": "حاول مرة أخرى",
+    "cancel": "إلغاء",
+    "done": "تم",
+    "close": "إغلاق",
+    "remove": "حذف",
+    "language": "اللغة",
+    "switchLanguage": "English",
+    "useDarkTheme": "التبديل إلى الوضع الداكن",
+    "useLightTheme": "التبديل إلى الوضع الفاتح"
+  },
+  "errors": {
+    "network": {
+      "title": "لا يوجد اتصال",
+      "message": "تحقق من اتصالك بالإنترنت وحاول مرة أخرى."
+    },
+    "timeout": {
+      "title": "استغرق الطلب وقتاً طويلاً",
+      "message": "لم تستجب الخدمة في الوقت المحدد. يرجى المحاولة مرة أخرى."
+    },
+    "general": {
+      "title": "حدث خطأ ما",
+      "message": "تعذّر إكمال طلبك. يرجى المحاولة مرة أخرى."
+    },
+    "validation": {
+      "title": "لا يمكن المتابعة"
+    },
+    "codes": {
+      "insufficientBalance": "رصيدك لا يكفي لمبلغ الشحن ورسوم الخدمة البالغة 3 دراهم.",
+      "beneficiaryMonthlyLimitExceeded": "هذا المبلغ يتجاوز الحد الشهري لهذا المستفيد.",
+      "monthlyLimitExceeded": "هذا المبلغ يتجاوز حدك الشهري البالغ 3,000 درهم لجميع المستفيدين.",
+      "invalidAmount": "اختر أحد مبالغ الشحن المتاحة.",
+      "beneficiaryLimitReached": "يمكنك إضافة 5 مستفيدين نشطين كحد أقصى. احذف أحدهم لإضافة آخر.",
+      "beneficiaryNotFound": "هذا المستفيد لم يعد موجوداً.",
+      "beneficiaryInactive": "تم حذف هذا المستفيد.",
+      "duplicateBeneficiary": "هذا الرقم مضاف بالفعل كمستفيد.",
+      "invalidNickname": "يجب أن يتكون الاسم المختصر من 1 إلى 20 حرفاً.",
+      "invalidPhoneNumber": "أدخل رقم هاتف متحرك إماراتي صحيح.",
+      "serviceUnavailable": "خدمة الشحن مشغولة حالياً. يرجى المحاولة بعد قليل.",
+      "invalidCredentials": "رقم الهاتف المتحرك أو كلمة المرور غير صحيحة.",
+      "unauthorized": "انتهت جلستك. يرجى تسجيل الدخول مرة أخرى."
+    }
+  },
+  "offline": {
+    "banner": "أنت غير متصل. نعرض آخر بيانات محفوظة.",
+    "staleData": "نعرض بيانات محفوظة — اسحب للتحديث.",
+    "actionNeedsConnection": "أنت غير متصل. اتصل بالإنترنت للمتابعة."
+  },
+  "auth": {
+    "welcomeTitle": "مرحباً بعودتك",
+    "phoneLabel": "رقم الهاتف المتحرك",
+    "passwordLabel": "كلمة المرور",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+    "signIn": "تسجيل الدخول",
+    "passwordEmpty": "أدخل كلمة المرور.",
+    "demoAccountsTitle": "حسابات تجريبية",
+    "demoAccountsSubtitle": "اضغط على حساب لتسجيل الدخول. كلمة المرور للحسابين {password}.",
+    "demoLimit": "{limit} لكل مستفيد شهرياً",
+    "signOut": "تسجيل الخروج",
+    "signOutTitle": "تسجيل الخروج؟",
+    "signOutMessage": "ستحتاج إلى تسجيل الدخول مرة أخرى لإجراء الشحن.",
+    "sessionExpired": "انتهت جلستك. يرجى تسجيل الدخول مرة أخرى."
+  },
+  "home": {
+    "greeting": "مرحباً، {}",
+    "balanceLabel": "الرصيد المتاح",
+    "verified": "موثّق",
+    "unverified": "غير موثّق",
+    "monthlyUsage": "إجمالي الشحن هذا الشهر",
+    "usageOf": "{used} من {limit}",
+    "unverifiedHint": "الحسابات غير الموثّقة يمكنها شحن {} لكل مستفيد شهرياً.",
+    "beneficiariesTitle": "المستفيدون",
+    "beneficiariesCount": "{count} من {max}",
+    "addBeneficiary": "إضافة",
+    "maxBeneficiariesReached": "وصلت إلى {} مستفيدين نشطين. احذف أحدهم لإضافة آخر.",
+    "history": "السجل",
+    "loadError": "تعذّر تحميل حسابك."
+  },
+  "beneficiaries": {
+    "emptyTitle": "لا يوجد مستفيدون بعد",
+    "emptyMessage": "أضف رقم هاتف متحرك إماراتي لبدء الشحن.",
+    "topUp": "شحن",
+    "usedThisMonth": "{used} من {limit} هذا الشهر",
+    "limitReached": "تم بلوغ الحد الشهري",
+    "moreOptions": "خيارات إضافية لـ {}",
+    "removeTitle": "حذف {}؟",
+    "removeMessage": "يمكنك إضافة هذا الرقم لاحقاً. عمليات الشحن المرسلة هذا الشهر تبقى محسوبة ضمن حده.",
+    "removed": "تم حذف {}.",
+    "added": "تمت إضافة {}."
+  },
+  "addBeneficiary": {
+    "title": "إضافة مستفيد",
+    "nicknameLabel": "الاسم المختصر",
+    "nicknameHint": "مثال: أمي",
+    "phoneLabel": "رقم الهاتف المتحرك الإماراتي",
+    "phoneHint": "50 123 4567",
+    "submit": "إضافة المستفيد",
+    "nicknameEmpty": "أدخل اسماً مختصراً.",
+    "nicknameTooLong": "استخدم {} حرفاً أو أقل.",
+    "phoneEmpty": "أدخل رقم الهاتف المتحرك.",
+    "phoneInvalid": "أدخل رقماً إماراتياً صحيحاً، مثال: 050 123 4567.",
+    "phoneDuplicate": "هذا الرقم مضاف بالفعل كمستفيد."
+  },
+  "topUp": {
+    "title": "شحن الرصيد",
+    "chooseAmount": "اختر المبلغ",
+    "remainingForBeneficiary": "المتبقي لـ {} هذا الشهر",
+    "remainingOverall": "المتبقي لجميع المستفيدين",
+    "remainingOfLimit": "متبقٍ {remaining} من {limit}",
+    "summaryAmount": "مبلغ الشحن",
+    "summaryFee": "رسوم الخدمة",
+    "summaryTotal": "الإجمالي المستحق",
+    "summaryBalanceAfter": "الرصيد بعد الشحن",
+    "submit": "اشحن {}",
+    "selectAmount": "اختر مبلغاً",
+    "reasonLowBalance": "رصيد غير كافٍ",
+    "reasonOverLimit": "يتجاوز الحد",
+    "reasonUnavailable": "غير متاح",
+    "confirmTitle": "تأكيد الشحن",
+    "confirmMessage": "سيتم إرسال {amount} إلى {name} ({phone}). سيُخصم {total} من رصيدك، شاملاً رسوم الخدمة {fee}.",
+    "confirmAction": "تأكيد والدفع",
+    "beneficiaryUnavailable": "هذا المستفيد لم يعد متاحاً.",
+    "optionsFromCache": "نعرض خيارات الشحن المحفوظة."
+  },
+  "topUpSuccess": {
+    "title": "تم الشحن",
+    "message": "تمت إضافة {amount} إلى رقم {name}.",
+    "reference": "رقم المرجع",
+    "date": "التاريخ",
+    "amountPaid": "إجمالي المدفوع",
+    "newBalance": "الرصيد الجديد",
+    "done": "تم",
+    "copyReference": "نسخ المرجع",
+    "referenceCopied": "تم نسخ المرجع"
+  },
+  "transactions": {
+    "title": "سجل العمليات",
+    "emptyTitle": "لا توجد عمليات شحن بعد",
+    "emptyMessage": "ستظهر هنا عمليات الشحن التي ترسلها.",
+    "statusSuccess": "ناجحة",
+    "statusPending": "قيد المعالجة",
+    "statusFailed": "فشلت",
+    "loadMoreError": "تعذّر تحميل المزيد. اضغط للمحاولة مرة أخرى.",
+    "noMore": "هذا كل شيء.",
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "breakdown": "{amount} + رسوم {fee}",
+    "monthTotal": "تم شحن {total}",
+    "detailsTitle": "تفاصيل الشحن"
+  },
+  "devTools": {
+    "title": "أدوات العرض التجريبي",
+    "subtitle": "تعمل هذه الأدوات على الخادم التجريبي لتجربة كل القواعد وحالات الخطأ.",
+    "offline": "محاكاة انقطاع الاتصال",
+    "offlineSubtitle": "تفشل كل الطلبات بخطأ اتصال",
+    "failures": "محاكاة أخطاء الخادم",
+    "failuresSubtitle": "تفشل 30% من الطلبات بالخطأ HTTP 503",
+    "slowNetwork": "شبكة بطيئة",
+    "slowNetworkSubtitle": "3 ثوانٍ لكل طلب",
+    "addBalance": "إضافة 500 درهم إلى الرصيد",
+    "lowBalance": "تعيين الرصيد إلى 12 درهماً",
+    "reset": "إعادة ضبط البيانات التجريبية",
+    "done": "تم التحديث."
+  }
+}
